@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppValidacaoLogin.MainPage"
+             BackgroundColor="Gray">
+
+    <StackLayout Padding="20">
+        <Label Text="Validation Login" HorizontalTextAlignment="Center" VerticalOptions="Start" FontSize="30"/>
+        <StackLayout HorizontalOptions="Center" WidthRequest="200">
+            <Frame BackgroundColor="LightGray" BorderColor="Black">
+
+                <StackLayout Padding="15">
+                    
+                    <Label Text="Login" TextColor="Black"/>
+                    <!--Login-->
+                    <Entry x:Name="ttxtlogin" TextColor="Red"/>
+                    <Label x:Name="lblValidationLogin"
+                           Text="Informe o login"
+                            TextColor="Red"
+                            FontSize="12"
+                            IsVisible="False"/>
+                    <Label Text="Senha" TextColor="Black"/>
+                    <!--Senha-->
+                    <Entry x:Name="txtSenha" TextColor="Red"/>
+                    <Label x:Name="lblValidationSenha"
+                           Text="Informe a senha"
+                           TextColor="Red"
+                           FontSize="12"
+                           IsVisible="False"/>
+                    <!--botão Entrar-->
+                    <Button x:Name="btnEntrar"
+                            Text="Entrar"
+                            Clicked="btnEntrar_Clicked"
+                            Margin="10"
+                            BackgroundColor="Purple"/>
+                </StackLayout>
+            </Frame>
+        </StackLayout>
+    </StackLayout>
+
+</ContentPage>

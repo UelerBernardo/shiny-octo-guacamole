@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MAUI\\AppValidacaoLogin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A28ED2C2-54A4-4810-B2A9-1F927FC3F877}|AppValidacaoLogin\\AppValidacaoLogin.csproj|c:\\maui\\appvalidacaologin\\appvalidacaologin\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A28ED2C2-54A4-4810-B2A9-1F927FC3F877}|AppValidacaoLogin\\AppValidacaoLogin.csproj|solutionrelative:appvalidacaologin\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28ED2C2-54A4-4810-B2A9-1F927FC3F877}|AppValidacaoLogin\\AppValidacaoLogin.csproj|c:\\maui\\appvalidacaologin\\appvalidacaologin\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28ED2C2-54A4-4810-B2A9-1F927FC3F877}|AppValidacaoLogin\\AppValidacaoLogin.csproj|solutionrelative:appvalidacaologin\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28ED2C2-54A4-4810-B2A9-1F927FC3F877}|AppValidacaoLogin\\AppValidacaoLogin.csproj|c:\\maui\\appvalidacaologin\\appvalidacaologin\\appvalidationlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28ED2C2-54A4-4810-B2A9-1F927FC3F877}|AppValidacaoLogin\\AppValidacaoLogin.csproj|solutionrelative:appvalidacaologin\\appvalidationlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28ED2C2-54A4-4810-B2A9-1F927FC3F877}|AppValidacaoLogin\\AppValidacaoLogin.csproj|c:\\maui\\appvalidacaologin\\appvalidacaologin\\validation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28ED2C2-54A4-4810-B2A9-1F927FC3F877}|AppValidacaoLogin\\AppValidacaoLogin.csproj|solutionrelative:appvalidacaologin\\validation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 242,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Validation.cs",
+              "DocumentMoniker": "C:\\MAUI\\AppValidacaoLogin\\AppValidacaoLogin\\Validation.cs",
+              "RelativeDocumentMoniker": "AppValidacaoLogin\\Validation.cs",
+              "ToolTip": "C:\\MAUI\\AppValidacaoLogin\\AppValidacaoLogin\\Validation.cs",
+              "RelativeToolTip": "AppValidacaoLogin\\Validation.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T23:38:59.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appValidationLogin.cs",
+              "DocumentMoniker": "C:\\MAUI\\AppValidacaoLogin\\AppValidacaoLogin\\appValidationLogin.cs",
+              "RelativeDocumentMoniker": "AppValidacaoLogin\\appValidationLogin.cs",
+              "ToolTip": "C:\\MAUI\\AppValidacaoLogin\\AppValidacaoLogin\\appValidationLogin.cs",
+              "RelativeToolTip": "AppValidacaoLogin\\appValidationLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T23:27:25.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\MAUI\\AppValidacaoLogin\\AppValidacaoLogin\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "AppValidacaoLogin\\MainPage.xaml.cs",
+              "ToolTip": "C:\\MAUI\\AppValidacaoLogin\\AppValidacaoLogin\\MainPage.xaml.cs",
+              "RelativeToolTip": "AppValidacaoLogin\\MainPage.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADgvxsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T22:57:26.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\MAUI\\AppValidacaoLogin\\AppValidacaoLogin\\MainPage.xaml",
+              "RelativeDocumentMoniker": "AppValidacaoLogin\\MainPage.xaml",
+              "ToolTip": "C:\\MAUI\\AppValidacaoLogin\\AppValidacaoLogin\\MainPage.xaml",
+              "RelativeToolTip": "AppValidacaoLogin\\MainPage.xaml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwA8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-26T22:39:42.3Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
